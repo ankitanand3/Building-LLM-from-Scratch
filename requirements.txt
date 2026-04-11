@@ -2,3 +2,4 @@ ipykernel
 torch
 tiktoken==0.7.0
 numpy
+matplotlib
